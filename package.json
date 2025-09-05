@@ -1,0 +1,37 @@
+{
+  "name": "opiekunka.eu",
+  "version": "1.0.0",
+  "description": "small, command-line-based application to manage customer loyalty points",
+  "homepage": "https://github.com/dudek-igor/cli-loyalty-points#readme",
+  "bugs": {
+    "url": "https://github.com/dudek-igor/cli-loyalty-points/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dudek-igor/cli-loyalty-points.git"
+  },
+  "license": "ISC",
+  "author": "Igor Dudek",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "loyalty-points": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.2",
+    "@types/node": "^24.3.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "commander": "^14.0.0"
+  }
+}
