@@ -7,6 +7,13 @@
     "compilerOptions": {
       "outDir": "./dist",
       "rootDir": "./src",
+      "baseUrl": "./src",
+      "paths": {
+        "@/*": ["./*"],
+        "@/models/*": ["./models/*"],
+        "@/services/*": ["./services/*"],
+        "@/cli/*": ["./cli/*"]
+      },
       "forceConsistentCasingInFileNames": true,
       "declaration": true,
       "declarationMap": true,
