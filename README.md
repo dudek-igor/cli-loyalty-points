@@ -36,12 +36,25 @@ loyalty-points balance "customer123"
 # Build project
 npm run build
 
-# Run in dev mode
+# Run in dev mode (single execution)
 npm run dev <command>
+
+# Run in dev mode with auto-restart (nodemon)
+npm run dev:watch <command>
 
 # Run in prod mode
 npm run start <command>
 ```
+
+### Development with Nodemon
+
+For active development, use `npm run dev:watch` which automatically restarts the application when you make changes to TypeScript files in the `src/` directory.
+
+**Features:**
+- ✅ **Auto-restart**: Restarts on file changes
+- ✅ **TypeScript support**: Watches `.ts` files
+- ✅ **Smart ignoring**: Ignores test files
+- ✅ **1-second delay**: Prevents rapid restarts
 
 ---
 
