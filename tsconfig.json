@@ -12,7 +12,8 @@
         "@/*": ["./*"],
         "@/models/*": ["./models/*"],
         "@/services/*": ["./services/*"],
-        "@/cli/*": ["./cli/*"]
+        "@/cli/*": ["./cli/*"],
+        "@/controllers/*": ["./controllers/*"]
       },
       "forceConsistentCasingInFileNames": true,
       "declaration": true,
